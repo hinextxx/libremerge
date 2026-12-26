@@ -1819,10 +1819,6 @@ O arquivo pode ser somente leitura.</translation>
         <translation>Com o &amp;Editor Externo</translation>
     </message>
     <message>
-        <source>Copy %1 to %2</source>
-        <translation>Copiar %1 para %2</translation>
-    </message>
-    <message>
         <source>Delete %1</source>
         <translation>Excluir %1</translation>
     </message>
@@ -1841,6 +1837,18 @@ O arquivo pode ser somente leitura.</translation>
     <message>
         <source>right</source>
         <translation>direita</translation>
+    </message>
+    <message>
+        <source>Left Side - Select Destination Folder:</source>
+        <translation>Lado Esquerdo - Selecionar Pasta de Destino:</translation>
+    </message>
+    <message>
+        <source>Middle Side - Select Destination Folder:</source>
+        <translation>Lado do Meio - Selecionar Pasta de Destino:</translation>
+    </message>
+    <message>
+        <source>Right Side - Select Destination Folder:</source>
+        <translation>Lado Direito - Selecionar Pasta de Destino:</translation>
     </message>
     <message numerus="yes">
         <source>%n item(s) could not be deleted.</source>
@@ -1878,6 +1886,78 @@ Clique em Permitir para dá-la, ou escolha uma pasta acima dela.</translation>
         <translation>Cancelar</translation>
     </message>
     <message>
+        <source>Left to Middle (%1)</source>
+        <translation>Da Esquerda para o Meio (%1)</translation>
+    </message>
+    <message>
+        <source>Left to Middle (%1 of %2)</source>
+        <translation>Da Esquerda para o Meio (%1 de %2)</translation>
+    </message>
+    <message>
+        <source>Left to Right (%1)</source>
+        <translation>Da Esquerda para a Direita (%1)</translation>
+    </message>
+    <message>
+        <source>Left to Right (%1 of %2)</source>
+        <translation>Da Esquerda para a Direita (%1 de %2)</translation>
+    </message>
+    <message>
+        <source>Left to... (%1)</source>
+        <translation>Da Esquerda para... (%1)</translation>
+    </message>
+    <message>
+        <source>Left to... (%1 of %2)</source>
+        <translation>Da Esquerda para... (%1 de %2)</translation>
+    </message>
+    <message>
+        <source>Middle to Left (%1)</source>
+        <translation>Do Meio para a Esquerda (%1)</translation>
+    </message>
+    <message>
+        <source>Middle to Left (%1 of %2)</source>
+        <translation>Do Meio para a Esquerda (%1 de %2)</translation>
+    </message>
+    <message>
+        <source>Middle to Right (%1)</source>
+        <translation>Do Meio para a Direita (%1)</translation>
+    </message>
+    <message>
+        <source>Middle to Right (%1 of %2)</source>
+        <translation>Do Meio para a Direita (%1 de %2)</translation>
+    </message>
+    <message>
+        <source>Middle to... (%1)</source>
+        <translation>Do Meio para... (%1)</translation>
+    </message>
+    <message>
+        <source>Middle to... (%1 of %2)</source>
+        <translation>Do Meio para... (%1 de %2)</translation>
+    </message>
+    <message>
+        <source>Right to Middle (%1)</source>
+        <translation>Da Direita para o Meio (%1)</translation>
+    </message>
+    <message>
+        <source>Right to Middle (%1 of %2)</source>
+        <translation>Da Direita para o Meio (%1 de %2)</translation>
+    </message>
+    <message>
+        <source>Right to Left (%1)</source>
+        <translation>Da Direita para a Esquerda (%1)</translation>
+    </message>
+    <message>
+        <source>Right to Left (%1 of %2)</source>
+        <translation>Da Direita para a Esquerda (%1 de %2)</translation>
+    </message>
+    <message>
+        <source>Right to... (%1)</source>
+        <translation>Da Direita para... (%1)</translation>
+    </message>
+    <message>
+        <source>Right to... (%1 of %2)</source>
+        <translation>Da Direita para... (%1 de %2)</translation>
+    </message>
+    <message>
         <source>Cancelling…</source>
         <translation>Cancelando…</translation>
     </message>
@@ -1904,6 +1984,10 @@ Clique em Permitir para dá-la, ou escolha uma pasta acima dela.</translation>
     <message>
         <source>Cancelled — partial results. </source>
         <translation>Cancelado — resultados parciais. </translation>
+    </message>
+    <message>
+        <source>&amp;Copy</source>
+        <translation>&amp;Copiar</translation>
     </message>
     <message numerus="yes">
         <source>Copy %n item(s) (%1)? Overwritten files are deleted.</source>

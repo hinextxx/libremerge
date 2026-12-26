@@ -1948,11 +1948,6 @@ File may be read-only.</source>
         <translation>使用外部编辑器(&amp;E)</translation>
     </message>
     <message>
-        <source>Copy %1 to %2</source>
-        <translatorcomment>LibreMerge&apos;s own text: not in WinMerge&apos;s catalog.</translatorcomment>
-        <translation>将%1复制到%2</translation>
-    </message>
-    <message>
         <source>Delete %1</source>
         <translatorcomment>LibreMerge&apos;s own text: not in WinMerge&apos;s catalog.</translatorcomment>
         <translation>删除%1</translation>
@@ -2040,6 +2035,94 @@ Click Allow to give it, or pick a folder above it.</source>
     <message>
         <source>Error backing up file</source>
         <translation>备份文件时出错</translation>
+    </message>
+    <message>
+        <source>Left to Middle (%1)</source>
+        <translation>左侧到中间 (%1)</translation>
+    </message>
+    <message>
+        <source>Left to Middle (%1 of %2)</source>
+        <translation>左侧到中间 (%1 / %2)</translation>
+    </message>
+    <message>
+        <source>Left to Right (%1)</source>
+        <translation>左侧到右侧 (%1)</translation>
+    </message>
+    <message>
+        <source>Left to Right (%1 of %2)</source>
+        <translation>左侧到右侧 (%1 / %2)</translation>
+    </message>
+    <message>
+        <source>Left to... (%1)</source>
+        <translation>左侧到... (%1)</translation>
+    </message>
+    <message>
+        <source>Left to... (%1 of %2)</source>
+        <translation>左侧到... (%1 / %2)</translation>
+    </message>
+    <message>
+        <source>Middle to Left (%1)</source>
+        <translation>中间到左侧 (%1)</translation>
+    </message>
+    <message>
+        <source>Middle to Left (%1 of %2)</source>
+        <translation>中间到左侧 (%1 / %2)</translation>
+    </message>
+    <message>
+        <source>Middle to Right (%1)</source>
+        <translation>中间到右侧 (%1)</translation>
+    </message>
+    <message>
+        <source>Middle to Right (%1 of %2)</source>
+        <translation>中间到右侧 (%1 / %2)</translation>
+    </message>
+    <message>
+        <source>Middle to... (%1)</source>
+        <translation>中间到... (%1)</translation>
+    </message>
+    <message>
+        <source>Middle to... (%1 of %2)</source>
+        <translation>中间到... (%1 / %2)</translation>
+    </message>
+    <message>
+        <source>Right to Middle (%1)</source>
+        <translation>右侧到中间 (%1)</translation>
+    </message>
+    <message>
+        <source>Right to Middle (%1 of %2)</source>
+        <translation>右侧到中间 (%1 / %2)</translation>
+    </message>
+    <message>
+        <source>Right to Left (%1)</source>
+        <translation>右侧到左侧 (%1)</translation>
+    </message>
+    <message>
+        <source>Right to Left (%1 of %2)</source>
+        <translation>右侧到左侧 (%1 / %2)</translation>
+    </message>
+    <message>
+        <source>Right to... (%1)</source>
+        <translation>右侧到... (%1)</translation>
+    </message>
+    <message>
+        <source>Right to... (%1 of %2)</source>
+        <translation>右侧到... (%1 / %2)</translation>
+    </message>
+    <message>
+        <source>&amp;Copy</source>
+        <translation>复制(&amp;C)</translation>
+    </message>
+    <message>
+        <source>Left Side - Select Destination Folder:</source>
+        <translation>左侧 - 请选择目标文件夹：</translation>
+    </message>
+    <message>
+        <source>Middle Side - Select Destination Folder:</source>
+        <translation>中间 - 请选择目标文件夹：</translation>
+    </message>
+    <message>
+        <source>Right Side - Select Destination Folder:</source>
+        <translation>右侧 - 请选择目标文件夹：</translation>
     </message>
     <message numerus="yes">
         <source>Move %n item(s) to the Trash?</source>

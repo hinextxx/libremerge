@@ -1952,11 +1952,6 @@ Patches sind nicht betroffen.</translation>
         <translation>Mit e&amp;xternem Editor</translation>
     </message>
     <message>
-        <source>Copy %1 to %2</source>
-        <translatorcomment>LibreMerge&apos;s own text: not in WinMerge&apos;s catalog.</translatorcomment>
-        <translation>Kopieren: %1 nach %2</translation>
-    </message>
-    <message>
         <source>Delete %1</source>
         <translatorcomment>LibreMerge&apos;s own text: not in WinMerge&apos;s catalog.</translatorcomment>
         <translation>Löschen: %1</translation>
@@ -2046,6 +2041,94 @@ Klicken Sie auf Erlauben, um sie zu erteilen, oder wählen Sie einen übergeordn
     <message>
         <source>Error backing up file</source>
         <translation>Fehler beim Erstellen einer Sicherheitskopie</translation>
+    </message>
+    <message>
+        <source>Left to Middle (%1)</source>
+        <translation>Links nach Mitte (%1)</translation>
+    </message>
+    <message>
+        <source>Left to Middle (%1 of %2)</source>
+        <translation>Links nach Mitte (%1 von %2)</translation>
+    </message>
+    <message>
+        <source>Left to Right (%1)</source>
+        <translation>Links nach rechts (%1)</translation>
+    </message>
+    <message>
+        <source>Left to Right (%1 of %2)</source>
+        <translation>Links nach rechts (%1 von %2)</translation>
+    </message>
+    <message>
+        <source>Left to... (%1)</source>
+        <translation>Links nach... (%1)</translation>
+    </message>
+    <message>
+        <source>Left to... (%1 of %2)</source>
+        <translation>Links nach... (%1 von %2)</translation>
+    </message>
+    <message>
+        <source>Middle to Left (%1)</source>
+        <translation>Mitte nach links (%1)</translation>
+    </message>
+    <message>
+        <source>Middle to Left (%1 of %2)</source>
+        <translation>Mitte nach links (%1 von %2)</translation>
+    </message>
+    <message>
+        <source>Middle to Right (%1)</source>
+        <translation>Mitte nach rechts (%1)</translation>
+    </message>
+    <message>
+        <source>Middle to Right (%1 of %2)</source>
+        <translation>Mitte nach rechts (%1 von %2)</translation>
+    </message>
+    <message>
+        <source>Middle to... (%1)</source>
+        <translation>Mitte nach... (%1)</translation>
+    </message>
+    <message>
+        <source>Middle to... (%1 of %2)</source>
+        <translation>Mitte nach... (%1 von %2)</translation>
+    </message>
+    <message>
+        <source>Right to Middle (%1)</source>
+        <translation>Rechts nach Mitte (%1)</translation>
+    </message>
+    <message>
+        <source>Right to Middle (%1 of %2)</source>
+        <translation>Rechts nach Mitte (%1 von %2)</translation>
+    </message>
+    <message>
+        <source>Right to Left (%1)</source>
+        <translation>Rechts nach links (%1)</translation>
+    </message>
+    <message>
+        <source>Right to Left (%1 of %2)</source>
+        <translation>Rechts nach links (%1 von %2)</translation>
+    </message>
+    <message>
+        <source>Right to... (%1)</source>
+        <translation>Rechts nach... (%1)</translation>
+    </message>
+    <message>
+        <source>Right to... (%1 of %2)</source>
+        <translation>Rechts nach... (%1 von %2)</translation>
+    </message>
+    <message>
+        <source>&amp;Copy</source>
+        <translation>&amp;Kopieren</translation>
+    </message>
+    <message>
+        <source>Left Side - Select Destination Folder:</source>
+        <translation>Linke Seite - Zielordner auswählen:</translation>
+    </message>
+    <message>
+        <source>Middle Side - Select Destination Folder:</source>
+        <translation>Mitte - Zielordner auswählen:</translation>
+    </message>
+    <message>
+        <source>Right Side - Select Destination Folder:</source>
+        <translation>Rechte Seite - Zielordner auswählen:</translation>
     </message>
     <message numerus="yes">
         <source>Move %n item(s) to the Trash?</source>

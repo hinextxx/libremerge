@@ -2156,11 +2156,6 @@ Potser el fitxer és només de lectura?</translation>
         <translation>Amb l&apos;editor &amp;extern</translation>
     </message>
     <message>
-        <source>Copy %1 to %2</source>
-        <translatorcomment>LibreMerge&apos;s own text: not in WinMerge&apos;s catalog.</translatorcomment>
-        <translation>Copia de %1 a %2</translation>
-    </message>
-    <message>
         <source>Delete %1</source>
         <translatorcomment>LibreMerge&apos;s own text: not in WinMerge&apos;s catalog.</translatorcomment>
         <translation>Suprimeix %1</translation>
@@ -2251,6 +2246,96 @@ Feu clic a Permet per a donar-lo, o trieu una carpeta que la contingui.</transla
     <message>
         <source>Error backing up file</source>
         <translation>Hi ha hagut un error en crear una còpia de seguretat del fitxer</translation>
+    </message>
+    <message>
+        <source>Left to Middle (%1)</source>
+        <translatorcomment>WinMerge&apos;s catalog has here the translation of &quot;Right to Middle (%1)&quot;, and there this one&apos;s: swapped back.</translatorcomment>
+        <translation>Esquerra cap al mig (%1)</translation>
+    </message>
+    <message>
+        <source>Left to Middle (%1 of %2)</source>
+        <translation>Esquerra al mig (%1 de %2)</translation>
+    </message>
+    <message>
+        <source>Left to Right (%1)</source>
+        <translation>Esquerra a dreta (%1)</translation>
+    </message>
+    <message>
+        <source>Left to Right (%1 of %2)</source>
+        <translation>Esquerra a dreta (%1 de %2)</translation>
+    </message>
+    <message>
+        <source>Left to... (%1)</source>
+        <translation>Esquerra a... (%1)</translation>
+    </message>
+    <message>
+        <source>Left to... (%1 of %2)</source>
+        <translation>Esquerra a... (%1 de %2)</translation>
+    </message>
+    <message>
+        <source>Middle to Left (%1)</source>
+        <translation>Mig cap a l&apos;esquerra (%1)</translation>
+    </message>
+    <message>
+        <source>Middle to Left (%1 of %2)</source>
+        <translation>Del mig a esquerra (%1 de %2)</translation>
+    </message>
+    <message>
+        <source>Middle to Right (%1)</source>
+        <translation>Mig cap a la dreta (%1)</translation>
+    </message>
+    <message>
+        <source>Middle to Right (%1 of %2)</source>
+        <translation>Del mig a dreta (%1 de %2)</translation>
+    </message>
+    <message>
+        <source>Middle to... (%1)</source>
+        <translation>Mig cap a... (%1)</translation>
+    </message>
+    <message>
+        <source>Middle to... (%1 of %2)</source>
+        <translation>Del mig a... (%1 de %2)</translation>
+    </message>
+    <message>
+        <source>Right to Middle (%1)</source>
+        <translatorcomment>WinMerge&apos;s catalog has here the translation of &quot;Left to Middle (%1)&quot;, and there this one&apos;s: swapped back.</translatorcomment>
+        <translation>Dreta cap al Mig (%1)</translation>
+    </message>
+    <message>
+        <source>Right to Middle (%1 of %2)</source>
+        <translation>Dreta al mig (%1 de %2)</translation>
+    </message>
+    <message>
+        <source>Right to Left (%1)</source>
+        <translation>Dreta a esquerra (%1)</translation>
+    </message>
+    <message>
+        <source>Right to Left (%1 of %2)</source>
+        <translation>Dreta a esquerra (%1 de %2)</translation>
+    </message>
+    <message>
+        <source>Right to... (%1)</source>
+        <translation>Dreta a... (%1)</translation>
+    </message>
+    <message>
+        <source>Right to... (%1 of %2)</source>
+        <translation>Dreta a... (%1 de %2)</translation>
+    </message>
+    <message>
+        <source>&amp;Copy</source>
+        <translation>&amp;Copia</translation>
+    </message>
+    <message>
+        <source>Left Side - Select Destination Folder:</source>
+        <translation>Costat esquerre - seleccioneu la carpeta de destinació:</translation>
+    </message>
+    <message>
+        <source>Middle Side - Select Destination Folder:</source>
+        <translation>Costat del mig - seleccioneu la carpeta de destinació:</translation>
+    </message>
+    <message>
+        <source>Right Side - Select Destination Folder:</source>
+        <translation>Costat dret - seleccioneu la carpeta de destinació:</translation>
     </message>
     <message numerus="yes">
         <source>Move %n item(s) to the Trash?</source>

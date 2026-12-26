@@ -924,6 +924,9 @@ int main(int argc, char *argv[])
 	QCommandLineOption selftestFolderSyncOpt(QStringLiteral("selftest-folder-sync"),
 		QStringLiteral("Save a file opened from a folder compare and verify its row updates (for testing)"));
 	parser.addOption(selftestFolderSyncOpt);
+	QCommandLineOption selftestFolderCopyToOpt(QStringLiteral("selftest-folder-copy-to"),
+		QStringLiteral("Check a folder compare's Copy submenu and its copies into a picked folder (for testing)"));
+	parser.addOption(selftestFolderCopyToOpt);
 	QCommandLineOption selftestFolder3OpsOpt(QStringLiteral("selftest-folder3-ops"),
 		QStringLiteral("Copy and delete rows in a 3-way folder compare and verify (for testing)"));
 	parser.addOption(selftestFolder3OpsOpt);
@@ -12234,6 +12237,186 @@ int main(int argc, char *argv[])
 		printf("skipped: macOS only\n");
 		return 0;
 #endif
+	}
+
+	if (parser.isSet(selftestFolderCopyToOpt))
+	{
+		// WinMerge's Copy submenu of a folder comparison (issue #35): to
+		// another side, and Left to... and the others into a folder picked
+		// for them (CDirView::DoDirActionTo), each with how many of the
+		// selected items it takes
+		QTemporaryDir dir;
+		if (!dir.isValid())
+			return 2;
+		bool ok = true;
+		const auto check = [&ok](bool condition, const char *what)
+		{
+			printf("%s: %s\n", what, condition ? "ok" : "FAILED");
+			ok = ok && condition;
+		};
+		const auto write = [](const QString &path, const QByteArray &bytes)
+		{
+			QDir().mkpath(QFileInfo(path).absolutePath());
+			QFile f(path);
+			if (!f.open(QIODevice::WriteOnly | QIODevice::Truncate))
+				std::exit(2);
+			f.write(bytes);
+		};
+		const auto read = [](const QString &path)
+		{
+			QFile f(path);
+			return f.open(QIODevice::ReadOnly) ? f.readAll() : QByteArray("<none>");
+		};
+		const auto waitFor = [](FolderCompareView *view) {
+			for (int i = 0; i < 400 && view->isComparingForTest(); ++i)
+			{
+				QThread::msleep(25);
+				QCoreApplication::processEvents();
+			}
+		};
+		// the Copy submenu's items: name, text and whether it is on
+		const auto copyItems = [](FolderCompareView *view) {
+			QMenu menu;
+			view->buildContextMenuForTest(&menu);
+			QStringList items;
+			if (QMenu *copy = menu.findChild<QMenu *>(QStringLiteral("copyMenu")))
+				for (QAction *action : copy->actions())
+					items.append(action->objectName() + QLatin1Char('=') + action->text()
+						+ (action->isEnabled() ? QString() : QStringLiteral(" (off)")));
+			return items;
+		};
+		const auto text = [](const char *source, int count, int total = -1) {
+			const QString format = FolderCompareView::tr(source);
+			return total < 0 ? format.arg(count) : format.arg(count).arg(total);
+		};
+		COptionsMgr *mgr = GetOptionsMgr();
+		const bool recycle = mgr->GetBool(OPT_USE_RECYCLE_BIN);
+		mgr->Set(OPT_USE_RECYCLE_BIN, false);
+
+		const QString left = dir.filePath(QStringLiteral("left"));
+		const QString right = dir.filePath(QStringLiteral("right"));
+		const QString target = dir.filePath(QStringLiteral("target"));
+		write(left + QStringLiteral("/both.txt"), "l\n");
+		write(right + QStringLiteral("/both.txt"), "r\n");
+		write(left + QStringLiteral("/left-only.txt"), "left only\n");
+		write(right + QStringLiteral("/right-only.txt"), "right only\n");
+		write(left + QStringLiteral("/sub/inner.txt"), "inner\n");
+		QDir().mkpath(target);
+
+		FolderCompareView view;
+		view.start(QStringList{ left, right });
+		waitFor(&view);
+
+		view.selectRowsForTest({ QStringLiteral("both.txt"), QStringLiteral("left-only.txt"),
+			QStringLiteral("right-only.txt") });
+		const QStringList three = copyItems(&view);
+		printf("  %s\n", qPrintable(three.join(QStringLiteral("; "))));
+		check(three == QStringList({
+				QStringLiteral("copyLeftToRight=") + text("Left to Right (%1 of %2)", 2, 3),
+				QStringLiteral("copyLeftTo=") + text("Left to... (%1 of %2)", 2, 3),
+				QStringLiteral("copyRightToLeft=") + text("Right to Left (%1 of %2)", 2, 3),
+				QStringLiteral("copyRightTo=") + text("Right to... (%1 of %2)", 2, 3) }),
+			"two folders: Left to Right, Left to..., Right to Left and Right to..., with 2 of the 3 items each");
+		view.selectRowsForTest({ QStringLiteral("left-only.txt") });
+		const QStringList one = copyItems(&view);
+		check(one == QStringList({
+				QStringLiteral("copyLeftToRight=") + text("Left to Right (%1)", 1),
+				QStringLiteral("copyLeftTo=") + text("Left to... (%1)", 1),
+				QStringLiteral("copyRightToLeft=") + text("Right to Left (%1 of %2)", 0, 1)
+					+ QStringLiteral(" (off)"),
+				QStringLiteral("copyRightTo=") + text("Right to... (%1 of %2)", 0, 1)
+					+ QStringLiteral(" (off)") }),
+			"an item only on the left: its count alone, and the right's items off");
+
+		// Left to...: the dialog's title, from the last folder copied into
+		{
+			QStringList asked;
+			QString answer;
+			FolderCompareView::setDestinationChooserForTest(
+				[&asked, &answer](const QString &title, const QString &start) {
+					asked.append(title + QStringLiteral(" | ") + start);
+					return answer;
+				});
+			const auto trigger = [&view](const char *name) {
+				QMenu menu;
+				view.buildContextMenuForTest(&menu);
+				if (QAction *action = menu.findChild<QAction *>(QLatin1String(name)))
+					action->trigger();
+			};
+			lm::setUnattended(true); // the question answers Cancel
+			view.selectRowsForTest({ QStringLiteral("both.txt") });
+			trigger("copyLeftTo"); // Cancel in the dialog
+			answer = target;
+			trigger("copyLeftTo"); // a folder, then Cancel in the question
+			trigger("copyRightTo");
+			lm::setUnattended(false);
+			FolderCompareView::setDestinationChooserForTest({});
+			printf("  %s\n", qPrintable(asked.join(QStringLiteral("; "))));
+			check(asked == QStringList({
+					FolderCompareView::tr("Left Side - Select Destination Folder:") + QStringLiteral(" | "),
+					FolderCompareView::tr("Left Side - Select Destination Folder:") + QStringLiteral(" | "),
+					FolderCompareView::tr("Right Side - Select Destination Folder:") + QStringLiteral(" | ") + target }),
+				"each side's title, the dialog starting in the folder picked last");
+			check(!QFileInfo::exists(target + QStringLiteral("/both.txt")),
+				"Cancel in the dialog or in the question copies nothing");
+		}
+
+		// the copies: each item by its name, a folder with what it holds
+		view.copyRowsToForTest({ QStringLiteral("both.txt"), QStringLiteral("sub"),
+			QStringLiteral("right-only.txt") }, 0, target);
+		check(read(target + QStringLiteral("/both.txt")) == "l\n"
+				&& read(target + QStringLiteral("/sub/inner.txt")) == "inner\n"
+				&& !QFileInfo::exists(target + QStringLiteral("/right-only.txt")),
+			"Left to...: the left's file and folder in the folder, an item not on the left left out");
+		view.copyRowsToForTest({ QStringLiteral("both.txt") }, 1, target);
+		check(read(target + QStringLiteral("/both.txt")) == "r\n",
+			"Right to...: the right's file over the one there");
+		check(read(left + QStringLiteral("/both.txt")) == "l\n"
+				&& read(right + QStringLiteral("/both.txt")) == "r\n"
+				&& view.rowCategoryForTest(QStringLiteral("both.txt")) == lm::FolderCompareItem::Different,
+			"the compared folders and the row as they were");
+		lm::setUnattended(true); // the warning goes to the terminal
+		view.copyRowsToForTest({ QStringLiteral("both.txt") }, 0, left);
+		view.copyRowsToForTest({ QStringLiteral("sub") }, 0, left + QStringLiteral("/sub"));
+		lm::setUnattended(false);
+		check(read(left + QStringLiteral("/both.txt")) == "l\n"
+				&& QDir(left + QStringLiteral("/sub")).entryList(QDir::NoDotAndDotDot | QDir::AllEntries)
+					== QStringList{ QStringLiteral("inner.txt") },
+			"an item onto itself and a folder into itself are refused, nothing touched");
+
+		// three folders: upstream's nine items, in its order
+		const QString a = dir.filePath(QStringLiteral("A"));
+		const QString b = dir.filePath(QStringLiteral("B"));
+		const QString c = dir.filePath(QStringLiteral("C"));
+		write(a + QStringLiteral("/x.txt"), "a\n");
+		write(b + QStringLiteral("/x.txt"), "b\n");
+		write(a + QStringLiteral("/y.txt"), "a\n");
+		FolderCompareView threeWay;
+		threeWay.start(QStringList{ a, b, c });
+		waitFor(&threeWay);
+		threeWay.selectRowsForTest({ QStringLiteral("x.txt"), QStringLiteral("y.txt") });
+		const QStringList nine = copyItems(&threeWay);
+		printf("  %s\n", qPrintable(nine.join(QStringLiteral("; "))));
+		check(nine == QStringList({
+				QStringLiteral("copyLeftToMiddle=") + text("Left to Middle (%1)", 2),
+				QStringLiteral("copyLeftToRight=") + text("Left to Right (%1)", 2),
+				QStringLiteral("copyLeftTo=") + text("Left to... (%1)", 2),
+				QStringLiteral("copyMiddleToLeft=") + text("Middle to Left (%1 of %2)", 1, 2),
+				QStringLiteral("copyMiddleToRight=") + text("Middle to Right (%1 of %2)", 1, 2),
+				QStringLiteral("copyMiddleTo=") + text("Middle to... (%1 of %2)", 1, 2),
+				QStringLiteral("copyRightToMiddle=") + text("Right to Middle (%1 of %2)", 0, 2)
+					+ QStringLiteral(" (off)"),
+				QStringLiteral("copyRightToLeft=") + text("Right to Left (%1 of %2)", 0, 2)
+					+ QStringLiteral(" (off)"),
+				QStringLiteral("copyRightTo=") + text("Right to... (%1 of %2)", 0, 2)
+					+ QStringLiteral(" (off)") }),
+			"three folders: the nine items, Middle to... among them");
+		threeWay.copyRowsToForTest({ QStringLiteral("x.txt") }, 1, target);
+		check(read(target + QStringLiteral("/x.txt")) == "b\n", "Middle to...: the middle's file");
+
+		mgr->Set(OPT_USE_RECYCLE_BIN, recycle);
+		printf("ok: %d\n", ok);
+		return ok ? 0 : 1;
 	}
 
 	if (parser.isSet(selftestFolder3OpsOpt))

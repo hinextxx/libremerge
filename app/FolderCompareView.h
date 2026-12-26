@@ -188,6 +188,15 @@ public:
 	    tests). */
 	void buildContextMenuForTest(QMenu *menu) { buildContextMenu(menu); }
 	void copyRowForTest(const QString &name, int sourceSide, int targetSide);
+	/** Copy these rows' items of a side into a folder, without the
+	    folder dialog and the confirmation (for tests). */
+	void copyRowsToForTest(const QStringList &names, int sourceSide, const QString &destination);
+	/** Pick the folder of Copy > Left to... and the others instead of the
+	    folder dialog: called with the dialog's title and its start folder,
+	    returns the folder, empty for Cancel (for tests; an empty function
+	    puts the dialog back). */
+	static void setDestinationChooserForTest(
+		std::function<QString(const QString &title, const QString &start)> chooser);
 	/** Delete one row's sides without the confirmation (for tests). */
 	void deleteRowForTest(const QString &name, const QList<int> &sides);
 
@@ -273,6 +282,9 @@ private slots:
 	void updateProgress();
 	void compareFinished();
 	void copySelected(int sourceSide, int targetSide);
+	/** CDirView::OnCtxtDirCopyTo: the selected items of a side copied
+	    into a folder picked for them. */
+	void copySelectedTo(int sourceSide);
 	void deleteSelected(const QList<int> &sides);
 
 private:
@@ -287,6 +299,10 @@ private:
 	QString sideName(int side) const;
 	void copyRows(const QList<QTreeWidgetItem *> &rows, int sourceSide,
 		int targetSide);
+	void copyRowsTo(const QList<QTreeWidgetItem *> &rows, int sourceSide,
+		const QString &destination);
+	/** Upstream's SIDE_TYPE of a side: 0 left, 1 middle, 2 right. */
+	int sideType(int side) const;
 	void deleteRows(const QList<QTreeWidgetItem *> &rows,
 		const QList<int> &sides);
 	void adjustCategoryCounters(lm::FolderCompareItem::Category from,
@@ -348,6 +364,9 @@ private:
 	QString intendedSidePath(QTreeWidgetItem *row, int side) const;
 
 	QString m_roots[3];
+	/** The folder Copy > Left to... last copied into (CDirView's
+	    m_lastCopyFolder), where its dialog starts. */
+	QString m_lastCopyFolder;
 	int m_sides = 2;
 	bool m_recursive = true;
 	int m_rowsRemoved = 0; // rows dropped since the scan (delete ops)
