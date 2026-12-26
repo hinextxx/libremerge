@@ -53,6 +53,55 @@
     </message>
 </context>
 <context>
+    <name>AutoMerge</name>
+    <message>
+        <source>Base File</source>
+        <translation>Fichiers de base</translation>
+    </message>
+    <message>
+        <source>Theirs File</source>
+        <translation>Leurs fichiers</translation>
+    </message>
+    <message>
+        <source>Mine File</source>
+        <translation>Mes fichiers</translation>
+    </message>
+    <message>
+        <source>Pane roles: Left=%1, Middle=%2, Right=%3</source>
+        <translation>Rôles des volets : Gauche=%1, Milieu=%2, Droite=%3</translation>
+    </message>
+    <message>
+        <source>Codepage change merged.</source>
+        <translation>Le changement de page de code a été fusionné.</translation>
+    </message>
+    <message>
+        <source>Codepage changes are conflicting.</source>
+        <translation>Les changements de page de code sont en conflit.</translation>
+    </message>
+    <message>
+        <source>EOL change merged.</source>
+        <translation>Les changements d&apos;EOL ont été fusionnés.</translation>
+    </message>
+    <message>
+        <source>EOL changes are conflicting.</source>
+        <translation>Les changements d&apos;EOL sont en conflit.</translation>
+    </message>
+    <message>
+        <source>Automatic merge completed.
+
+%1
+
+Automatic merges: %2
+Unresolved conflicts: %3</source>
+        <translation>Fusion automatique terminée.
+
+%1
+
+Fusions automatiques : %2
+Conflits non résolus : %3</translation>
+    </message>
+</context>
+<context>
     <name>ComparisonResultFilterDialog</name>
     <message>
         <source>Filter by Comparison Result</source>
@@ -256,6 +305,11 @@
         <translation>Tout copier vers la gauche</translation>
     </message>
     <message>
+        <source>Auto Merge</source>
+        <translatorcomment>After WinMerge&apos;s &quot;\nAuto Merge (Ctrl+Alt+M)&quot;.</translatorcomment>
+        <translation>Fusionner automatiquement</translation>
+    </message>
+    <message>
         <source>Undo</source>
         <translatorcomment>After WinMerge&apos;s &quot;&amp;Undo&quot;.</translatorcomment>
         <translation>Annuler</translation>
@@ -399,13 +453,17 @@
         </translation>
     </message>
     <message>
+        <source>, Word Diff. %1 of %2</source>
+        <translation>, diff. de mot %1 de %2</translation>
+    </message>
+    <message>
         <source>  • unsaved changes</source>
         <translatorcomment>LibreMerge&apos;s own text: not in WinMerge&apos;s catalog.</translatorcomment>
         <translation>  • changements non enregistrés</translation>
     </message>
     <message>
         <source>Line: %1</source>
-        <translation>Ligne: %1</translation>
+        <translation>Ligne : %1</translation>
     </message>
     <message>
         <source>None</source>
@@ -1329,7 +1387,6 @@ Cliquez sur Autoriser pour la donner, ou choisissez un dossier qui le contient.<
     </message>
     <message>
         <source>Clipboard at %1</source>
-        <translatorcomment>LibreMerge&apos;s own text: not in WinMerge&apos;s catalog.</translatorcomment>
         <translation>Presse-papiers à %1</translation>
     </message>
     <message>
@@ -1338,7 +1395,7 @@ Cliquez sur Autoriser pour la donner, ou choisissez un dossier qui le contient.<
     </message>
     <message>
         <source>All Files (*)</source>
-        <translatorcomment>LibreMerge&apos;s own text: not in WinMerge&apos;s catalog.</translatorcomment>
+        <translatorcomment>After WinMerge&apos;s &quot;All Files (*.*)|*.*||&quot;.</translatorcomment>
         <translation>Tous les fichiers (*)</translation>
     </message>
 </context>
@@ -1441,7 +1498,7 @@ Cliquez sur Autoriser pour la donner, ou choisissez un dossier qui le contient.<
     <name>FiltersDialog</name>
     <message>
         <source>File Filters (*.flt);;All Files (*)</source>
-        <translatorcomment>LibreMerge&apos;s own text: not in WinMerge&apos;s catalog.</translatorcomment>
+        <translatorcomment>After WinMerge&apos;s &quot;File Filters (*.flt)|*.flt|All Files (*.*)|*.*||&quot;.</translatorcomment>
         <translation>Filtres de fichier (*.flt);;Tous les fichiers (*)</translation>
     </message>
     <message>
@@ -1699,6 +1756,22 @@ Le fichier est peut-être en lecture seule.</translation>
         <translation>&amp;Précédent</translation>
     </message>
     <message>
+        <source>&amp;Mark All</source>
+        <translation>&amp;Tout marquer</translation>
+    </message>
+    <message>
+        <source>Mark All with Marker &amp;2</source>
+        <translation>Tout marquer avec le marqueur &amp;2</translation>
+    </message>
+    <message>
+        <source>Mark All with Marker &amp;3</source>
+        <translation>Tout marquer avec le marqueur &amp;3</translation>
+    </message>
+    <message>
+        <source>Clear &amp;Highlights</source>
+        <translation>Effacer les sur&amp;brillances</translation>
+    </message>
+    <message>
         <source>Cancel</source>
         <translation>Annuler</translation>
     </message>
@@ -1879,11 +1952,6 @@ Le fichier est peut-être en lecture seule.</translation>
         <translation>Avec un éditeur &amp;externe</translation>
     </message>
     <message>
-        <source>Copy %1 to %2</source>
-        <translatorcomment>LibreMerge&apos;s own text: not in WinMerge&apos;s catalog.</translatorcomment>
-        <translation>Copier de %1 vers %2</translation>
-    </message>
-    <message>
         <source>Delete %1</source>
         <translatorcomment>LibreMerge&apos;s own text: not in WinMerge&apos;s catalog.</translatorcomment>
         <translation>Supprimer (%1)</translation>
@@ -1973,6 +2041,94 @@ Cliquez sur Autoriser pour la donner, ou choisissez un dossier qui le contient.<
     <message>
         <source>Error backing up file</source>
         <translation>Erreur lors de la sauvegarde du fichier</translation>
+    </message>
+    <message>
+        <source>Left to Middle (%1)</source>
+        <translation>De Gauche vers Milieu (%1)</translation>
+    </message>
+    <message>
+        <source>Left to Middle (%1 of %2)</source>
+        <translation>Gauche vers Milieu (%1 de %2)</translation>
+    </message>
+    <message>
+        <source>Left to Right (%1)</source>
+        <translation>De Gauche vers Droite (%1)</translation>
+    </message>
+    <message>
+        <source>Left to Right (%1 of %2)</source>
+        <translation>Gauche vers Droite (%1 de %2)</translation>
+    </message>
+    <message>
+        <source>Left to... (%1)</source>
+        <translation>De Gauche vers... (%1)</translation>
+    </message>
+    <message>
+        <source>Left to... (%1 of %2)</source>
+        <translation>Gauche vers... (%1 de %2)</translation>
+    </message>
+    <message>
+        <source>Middle to Left (%1)</source>
+        <translation>De Milieu vers Gauche (%1)</translation>
+    </message>
+    <message>
+        <source>Middle to Left (%1 of %2)</source>
+        <translation>Milieu vers Gauche (%1 de %2)</translation>
+    </message>
+    <message>
+        <source>Middle to Right (%1)</source>
+        <translation>De Milieu vers Droite (%1)</translation>
+    </message>
+    <message>
+        <source>Middle to Right (%1 of %2)</source>
+        <translation>Milieu vers Droite (%1 de %2)</translation>
+    </message>
+    <message>
+        <source>Middle to... (%1)</source>
+        <translation>De Milieu vers... (%1)</translation>
+    </message>
+    <message>
+        <source>Middle to... (%1 of %2)</source>
+        <translation>Milieu vers... (%1 de %2)</translation>
+    </message>
+    <message>
+        <source>Right to Middle (%1)</source>
+        <translation>De Droite vers Milieu (%1)</translation>
+    </message>
+    <message>
+        <source>Right to Middle (%1 of %2)</source>
+        <translation>Droite vers Milieu (%1 de %2)</translation>
+    </message>
+    <message>
+        <source>Right to Left (%1)</source>
+        <translation>De Droite vers Gauche (%1)</translation>
+    </message>
+    <message>
+        <source>Right to Left (%1 of %2)</source>
+        <translation>Droite vers Gauche (%1 de %2)</translation>
+    </message>
+    <message>
+        <source>Right to... (%1)</source>
+        <translation>De Droite vers... (%1)</translation>
+    </message>
+    <message>
+        <source>Right to... (%1 of %2)</source>
+        <translation>Droite vers... (%1 de %2)</translation>
+    </message>
+    <message>
+        <source>&amp;Copy</source>
+        <translation>Co&amp;pier</translation>
+    </message>
+    <message>
+        <source>Left Side - Select Destination Folder:</source>
+        <translation>Volet Gauche - choisir le dossier de destination :</translation>
+    </message>
+    <message>
+        <source>Middle Side - Select Destination Folder:</source>
+        <translation>Volet Milieu - choisir le dossier de destination :</translation>
+    </message>
+    <message>
+        <source>Right Side - Select Destination Folder:</source>
+        <translation>Volet Droite - choisir le dossier de destination :</translation>
     </message>
     <message numerus="yes">
         <source>Move %n item(s) to the Trash?</source>
@@ -2892,6 +3048,11 @@ Cliquez sur Autoriser pour la donner, ou choisissez un dossier qui le contient.<
         <translation>Tout copier vers la gauche</translation>
     </message>
     <message>
+        <source>Auto Merge</source>
+        <translatorcomment>After WinMerge&apos;s &quot;\nAuto Merge (Ctrl+Alt+M)&quot;.</translatorcomment>
+        <translation>Fusionner automatiquement</translation>
+    </message>
+    <message>
         <source>Undo</source>
         <translatorcomment>After WinMerge&apos;s &quot;&amp;Undo&quot;.</translatorcomment>
         <translation>Annuler</translation>
@@ -3080,7 +3241,6 @@ Cliquez sur Autoriser pour la donner, ou choisissez un dossier qui le contient.<
     </message>
     <message>
         <source>Pt: (%1, %2)  RGBA: (%3, %4, %5, %6)  </source>
-        <translatorcomment>LibreMerge&apos;s own text: not in WinMerge&apos;s catalog.</translatorcomment>
         <translation>Pt : (%1, %2)  RGBA : (%3, %4, %5, %6)  </translation>
     </message>
     <message>
@@ -3095,7 +3255,6 @@ Cliquez sur Autoriser pour la donner, ou choisissez un dossier qui le contient.<
     </message>
     <message>
         <source>Rc: (%1, %2)  </source>
-        <translatorcomment>LibreMerge&apos;s own text: not in WinMerge&apos;s catalog.</translatorcomment>
         <translation>Rc : (%1, %2)  </translation>
     </message>
     <message>
@@ -3105,12 +3264,10 @@ Cliquez sur Autoriser pour la donner, ou choisissez un dossier qui le contient.<
     </message>
     <message>
         <source>Flipped: %1  </source>
-        <translatorcomment>LibreMerge&apos;s own text: not in WinMerge&apos;s catalog.</translatorcomment>
         <translation>Inversé : %1  </translation>
     </message>
     <message>
         <source>Rotated: %1  </source>
-        <translatorcomment>LibreMerge&apos;s own text: not in WinMerge&apos;s catalog.</translatorcomment>
         <translation>Rotation : %1  </translation>
     </message>
     <message>
@@ -3890,6 +4047,11 @@ Cliquez sur Autoriser pour la donner, ou choisissez un dossier qui le contient.<
         <source>Copy All to Le&amp;ft</source>
         <translatorcomment>After WinMerge&apos;s &quot;Cop&amp;y All to Left&quot;.</translatorcomment>
         <translation>Copier toutes vers la &amp;Gauche</translation>
+    </message>
+    <message>
+        <source>A&amp;uto Merge</source>
+        <translatorcomment>After WinMerge&apos;s &quot;A&amp;uto Merge\tCtrl+Alt+M&quot; (&quot;Fusion a&amp;utomatique&quot; there), with the M: the U is &quot;Copier vers la Ga&amp;uche&quot;&apos;s.</translatorcomment>
+        <translation>Fusion auto&amp;matique</translation>
     </message>
     <message>
         <source>S&amp;wap Panes</source>
@@ -4689,6 +4851,10 @@ Vérification de l&apos;identité binaire...</translation>
         <translation>aucun</translation>
     </message>
     <message>
+        <source>&amp;Hatch deleted lines</source>
+        <translation>&amp;Hachurer les lignes supprimées</translation>
+    </message>
+    <message>
         <source>View &amp;Settings...</source>
         <translation>Paramètre&amp;s d&apos;affichage...</translation>
     </message>
@@ -5005,7 +5171,7 @@ Vérification de l&apos;identité binaire...</translation>
     </message>
     <message>
         <source>Options files (*.ini);;All Files (*)</source>
-        <translatorcomment>After WinMerge&apos;s &quot;Fichiers de préférences (*.ini)|*.ini|Tous les fichiers (*.*)|*.*||&quot;.</translatorcomment>
+        <translatorcomment>After WinMerge&apos;s &quot;Options files (*.ini)|*.ini|All Files (*.*)|*.*||&quot;.</translatorcomment>
         <translation>Fichiers de préférences (*.ini);;Tous les fichiers (*)</translation>
     </message>
     <message>
@@ -5140,10 +5306,6 @@ Vérification de l&apos;identité binaire...</translation>
     <message>
         <source>Margin:</source>
         <translation>Marge :</translation>
-    </message>
-    <message>
-        <source>Search Marker:</source>
-        <translation>Marqueur de recherche :</translation>
     </message>
     <message>
         <source>User Defined Marker 1:</source>
@@ -5395,6 +5557,18 @@ Vérification de l&apos;identité binaire...</translation>
         <translation>Caractères de coupure de m&amp;ot :</translation>
     </message>
     <message>
+        <source>&amp;SQL dialect:</source>
+        <translation>Dialecte &amp;SQL :</translation>
+    </message>
+    <message>
+        <source>Find Highlight:</source>
+        <translation>Surbrillance de recherche :</translation>
+    </message>
+    <message>
+        <source>Double Click Highlight:</source>
+        <translation>Surbrillance au double-clic :</translation>
+    </message>
+    <message>
         <source>Items saved to or restored from the project file:</source>
         <translation>Éléments enregistrés ou restaurés à partir du fichier de projet :</translation>
     </message>
@@ -5589,10 +5763,12 @@ Restart required.&quot;.</translatorcomment>
     </message>
     <message>
         <source>Enable archive file support</source>
+        <translatorcomment>After WinMerge&apos;s &quot;&amp;Enable archive file support&quot;.</translatorcomment>
         <translation>Activer le support d&apos;archives</translation>
     </message>
     <message>
         <source>Detect archive type from file signature</source>
+        <translatorcomment>After WinMerge&apos;s &quot;&amp;Detect archive type from file signature&quot;.</translatorcomment>
         <translation>Détecter le type d&apos;archive d&apos;après la signature du fichier</translation>
     </message>
     <message>
@@ -5607,12 +5783,12 @@ Restart required.&quot;.</translatorcomment>
     </message>
     <message>
         <source>&amp;Add...</source>
-        <translatorcomment>LibreMerge&apos;s own text: not in WinMerge&apos;s catalog.</translatorcomment>
+        <translatorcomment>After WinMerge&apos;s &quot;Add&quot;.</translatorcomment>
         <translation>&amp;Ajouter...</translation>
     </message>
     <message>
         <source>Re&amp;move</source>
-        <translatorcomment>LibreMerge&apos;s own text: not in WinMerge&apos;s catalog.</translatorcomment>
+        <translatorcomment>After WinMerge&apos;s &quot;Remove&quot;.</translatorcomment>
         <translation>&amp;Retirer</translation>
     </message>
 </context>
@@ -5620,7 +5796,6 @@ Restart required.&quot;.</translatorcomment>
     <name>PaneSearch</name>
     <message>
         <source>Cannot find string &quot;%1&quot;.</source>
-        <translatorcomment>LibreMerge&apos;s own text: not in WinMerge&apos;s catalog.</translatorcomment>
         <translation>Chaîne &quot;%1&quot; non trouvée.</translation>
     </message>
 </context>
@@ -5678,7 +5853,7 @@ Restart required.&quot;.</translatorcomment>
     </message>
     <message>
         <source>Bro&amp;wse...</source>
-        <translatorcomment>After WinMerge&apos;s &quot;&amp;Parcourir...&quot;.</translatorcomment>
+        <translatorcomment>After WinMerge&apos;s &quot;Bro&amp;wse...&quot;.</translatorcomment>
         <translation>Parco&amp;urir...</translation>
     </message>
     <message>
@@ -5735,7 +5910,7 @@ Restart required.&quot;.</translatorcomment>
     </message>
     <message>
         <source>All Files (*)</source>
-        <translatorcomment>LibreMerge&apos;s own text: not in WinMerge&apos;s catalog.</translatorcomment>
+        <translatorcomment>After WinMerge&apos;s &quot;All Files (*.*)|*.*||&quot;.</translatorcomment>
         <translation>Tous les fichiers (*)</translation>
     </message>
     <message>
@@ -5949,7 +6124,7 @@ de 2	à 2
     </message>
     <message>
         <source>Tab-Separated Values (*.tsv *.txt);;All Files (*)</source>
-        <translatorcomment>LibreMerge&apos;s own text: not in WinMerge&apos;s catalog.</translatorcomment>
+        <translatorcomment>After WinMerge&apos;s &quot;Tab-Separated Values (*.tsv;*.txt)|*.tsv;*.txt|All Files (*.*)|*.*||&quot;.</translatorcomment>
         <translation>Valeurs séparées par des tabulations (*.tsv *.txt);;Tous les fichiers (*)</translation>
     </message>
     <message>
@@ -6152,6 +6327,11 @@ Cliquez sur Autoriser pour qu&apos;il puisse ouvrir le dossier affiché, ou choi
         <translation>Tout copier vers la gauche</translation>
     </message>
     <message>
+        <source>Auto Merge</source>
+        <translatorcomment>After WinMerge&apos;s &quot;\nAuto Merge (Ctrl+Alt+M)&quot;.</translatorcomment>
+        <translation>Fusionner automatiquement</translation>
+    </message>
+    <message>
         <source>Undo</source>
         <translatorcomment>After WinMerge&apos;s &quot;&amp;Undo&quot;.</translatorcomment>
         <translation>Annuler</translation>
@@ -6239,6 +6419,10 @@ Cliquez sur Autoriser pour qu&apos;il puisse ouvrir le dossier affiché, ou choi
         <translation>&amp;Tout réinitialiser</translation>
     </message>
     <message>
+        <source>E&amp;xclude This Column from Alignment</source>
+        <translation>E&amp;xclure cette colonne de l&apos;alignement</translation>
+    </message>
+    <message>
         <source>&amp;Filter by This Column</source>
         <translation>&amp;Filtrer par cette colonne</translation>
     </message>
@@ -6278,6 +6462,10 @@ Cliquez sur Autoriser pour qu&apos;il puisse ouvrir le dossier affiché, ou choi
             <numerusform>%n différence trouvée</numerusform>
             <numerusform>%n différences trouvées</numerusform>
         </translation>
+    </message>
+    <message>
+        <source>, Word Diff. %1 of %2</source>
+        <translation>, diff. de mot %1 de %2</translation>
     </message>
     <message>
         <source>tab</source>
@@ -6478,7 +6666,6 @@ Veuillez effacer le filtre d&apos;affichage ou modifier les paramètres de filtr
     </message>
     <message>
         <source>Marker Color %1</source>
-        <translatorcomment>LibreMerge&apos;s own text: not in WinMerge&apos;s catalog.</translatorcomment>
         <translation>Couleur du marqueur %1</translation>
     </message>
     <message>

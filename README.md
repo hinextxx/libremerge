@@ -72,8 +72,9 @@ the shortcuts are meant to be the same.
   projects, its options exported and imported in its format, and a Finder,
   Dolphin, Nemo or Nautilus menu like its shell extension.
 
-In English, Spanish, Catalan, French, German and Brazilian Portuguese, by
-the system's language. The full list, menu by menu, is in
+The interface follows the system language and supports English, Spanish,
+Catalan, French, German, Brazilian Portuguese and Simplified Chinese.
+The full list, menu by menu, is in
 [docs/features.md](docs/features.md).
 
 ## Screenshots
@@ -234,8 +235,10 @@ libremerge -noninteractive -enableexitcode -noprefs old/ new/ && echo same
 
 The descriptions (`-dl`, `-dm`, `-dr`), read-only sides (`-wl`, `-wm`,
 `-wr`), the focus (`-fl`, `-fm`, `-fr`), `-e`, `-x` and `-xq`, `-u`, the
-window type (`-t`), the compare method (`-m`), the subfolders (`-r`, `-r-`),
-the file filter (`-f`), the line and character to go to (`-l`, `-c`),
+auto-merge of three files (`-al`, `-am`, `-ar`), the window type (`-t`), the
+compare method (`-m`), the subfolders (`-r`, `-r-`),
+the file filter (`-f`), the display filter (`-displayfilter`, `-fd`), the
+line and character to go to (`-l`, `-c`),
 `-fileext`, the codepage (`-cp`), the table switches, the compare options
 (`-ignorews` and the like, and any option of the Options by WinMerge's name
 with `-cfg`), the output file (`-o`), the comparison's report (`-or`: of
@@ -252,7 +255,12 @@ a window where Qt's offscreen platform is there, and `-enableexitcode` makes
 the exit code 0 for identical files or folders, 1 for different ones and 2
 on an error.
 
-Not yet: auto-merge (`-al`, `-am`, `-ar`) and plugins; LibreMerge says so on the terminal when it meets them. Windows' own
+`-al`, `-am` and `-ar` merge into their pane what only one of the other two
+changed, as *Merge > Auto Merge* does, and leave the conflicts for you;
+with `-noninteractive -o merged.txt` the merged pane is written there.
+
+Not yet: plugins (`-unpacker`, `-prediffer`, `-aligner`) and
+`-clipboard-compare`; LibreMerge says so on the terminal when it meets them. Windows' own
 switches for a single instance (`-s`, `-sw`, `-g`) are taken and have no
 effect: each run is a separate LibreMerge, which a caller waits for anyway.
 </details>
@@ -280,7 +288,9 @@ stay on your computer. See the [privacy policy](PRIVACY.md).
 
 The comparisons come from WinMerge's own engine, checked against its test
 suite, and the windows, menus, options and shortcuts follow WinMerge's.
-Missing for now: auto-merge and plugins.
+*Merge > Auto Merge* works as WinMerge's does with its merge result pane
+turned off: the pane you are in takes the changes. Missing for now: plugins
+and the merge result pane.
 </details>
 
 <details>

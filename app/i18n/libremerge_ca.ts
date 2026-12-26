@@ -5,7 +5,7 @@
     <name>AboutDialog</name>
     <message>
         <source>About LibreMerge</source>
-        <translatorcomment>LibreMerge&apos;s own text: not in WinMerge&apos;s catalog.</translatorcomment>
+        <translatorcomment>After WinMerge&apos;s &quot;About WinMerge&quot;.</translatorcomment>
         <translation>Quant al LibreMerge</translation>
     </message>
     <message>
@@ -50,6 +50,57 @@
         <source>Support LibreMerge...</source>
         <translatorcomment>LibreMerge&apos;s own text: not in WinMerge&apos;s catalog.</translatorcomment>
         <translation>Doneu suport al LibreMerge...</translation>
+    </message>
+</context>
+<context>
+    <name>AutoMerge</name>
+    <message>
+        <source>Base File</source>
+        <translation>Fitxer base</translation>
+    </message>
+    <message>
+        <source>Theirs File</source>
+        <translation>El seu fitxer</translation>
+    </message>
+    <message>
+        <source>Mine File</source>
+        <translation>El meu fitxer</translation>
+    </message>
+    <message>
+        <source>Pane roles: Left=%1, Middle=%2, Right=%3</source>
+        <translatorcomment>WinMerge&apos;s catalog leaves this text in English, and so does LibreMerge.</translatorcomment>
+        <translation>Pane roles: Left=%1, Middle=%2, Right=%3</translation>
+    </message>
+    <message>
+        <source>Codepage change merged.</source>
+        <translation>El canvi de codificació de caràcters s&apos;ha fusionat.</translation>
+    </message>
+    <message>
+        <source>Codepage changes are conflicting.</source>
+        <translation>Els canvis de codificació de caràcters estan en conflicte.</translation>
+    </message>
+    <message>
+        <source>EOL change merged.</source>
+        <translation>El canvi en els salts de línia s&apos;han fusionat.</translation>
+    </message>
+    <message>
+        <source>EOL changes are conflicting.</source>
+        <translation>Els canvis en els salts de línia estan en conflicte.</translation>
+    </message>
+    <message>
+        <source>Automatic merge completed.
+
+%1
+
+Automatic merges: %2
+Unresolved conflicts: %3</source>
+        <translatorcomment>WinMerge&apos;s catalog leaves this text in English, and so does LibreMerge.</translatorcomment>
+        <translation>Automatic merge completed.
+
+%1
+
+Automatic merges: %2
+Unresolved conflicts: %3</translation>
     </message>
 </context>
 <context>
@@ -268,6 +319,11 @@
         <translation>Copia-ho tot a l&apos;esquerra</translation>
     </message>
     <message>
+        <source>Auto Merge</source>
+        <translatorcomment>After WinMerge&apos;s &quot;\nAuto Merge (Ctrl+Alt+M)&quot;.</translatorcomment>
+        <translation>Fusiona automàticament</translation>
+    </message>
+    <message>
         <source>Undo</source>
         <translatorcomment>After WinMerge&apos;s &quot;&amp;Undo&quot;.</translatorcomment>
         <translation>Desfés</translation>
@@ -412,6 +468,11 @@
             <numerusform>S&apos;ha trobat %n diferència</numerusform>
             <numerusform>S&apos;han trobat %n diferències</numerusform>
         </translation>
+    </message>
+    <message>
+        <source>, Word Diff. %1 of %2</source>
+        <translatorcomment>WinMerge&apos;s catalog leaves this text in English, and so does LibreMerge.</translatorcomment>
+        <translation>, Word Diff. %1 of %2</translation>
     </message>
     <message>
         <source>  • unsaved changes</source>
@@ -1475,12 +1536,12 @@ Feu clic a Permet per a donar-lo, o trieu una carpeta que la contingui.</transla
     </message>
     <message>
         <source>&amp;Edit Caption</source>
-        <translatorcomment>After WinMerge&apos;s &quot;&amp;Edita la llegenda\tF2&quot;.</translatorcomment>
+        <translatorcomment>After WinMerge&apos;s &quot;&amp;Edit Caption\tF2&quot;.</translatorcomment>
         <translation>&amp;Edita la llegenda</translation>
     </message>
     <message>
         <source>Edit &amp;Path</source>
-        <translatorcomment>LibreMerge&apos;s own text: not in WinMerge&apos;s catalog.</translatorcomment>
+        <translatorcomment>WinMerge&apos;s catalog leaves this text in English: translated for LibreMerge.</translatorcomment>
         <translation>Edita el &amp;camí</translation>
     </message>
     <message>
@@ -1489,7 +1550,7 @@ Feu clic a Permet per a donar-lo, o trieu una carpeta que la contingui.</transla
     </message>
     <message>
         <source>&amp;Open…</source>
-        <translatorcomment>After WinMerge&apos;s &quot;&amp;Obre...&quot;.</translatorcomment>
+        <translatorcomment>After WinMerge&apos;s &quot;&amp;Open...&quot;.</translatorcomment>
         <translation>&amp;Obre…</translation>
     </message>
     <message>
@@ -1502,7 +1563,7 @@ Feu clic a Permet per a donar-lo, o trieu una carpeta que la contingui.</transla
     </message>
     <message>
         <source>Clipboard at %1</source>
-        <translatorcomment>After WinMerge&apos;s &quot;Porta-retalls a %s&quot;.</translatorcomment>
+        <translatorcomment>After WinMerge&apos;s &quot;Clipboard at %s&quot;.</translatorcomment>
         <translation>Porta-retalls a %1</translation>
     </message>
     <message>
@@ -1511,7 +1572,7 @@ Feu clic a Permet per a donar-lo, o trieu una carpeta que la contingui.</transla
     </message>
     <message>
         <source>All Files (*)</source>
-        <translatorcomment>After WinMerge&apos;s &quot;Tots els fitxers (*.*)|*.*||&quot;.</translatorcomment>
+        <translatorcomment>After WinMerge&apos;s &quot;All Files (*.*)|*.*||&quot;.</translatorcomment>
         <translation>Tots els fitxers (*)</translation>
     </message>
 </context>
@@ -1632,7 +1693,7 @@ Feu clic a Permet per a donar-lo, o trieu una carpeta que la contingui.</transla
     <name>FiltersDialog</name>
     <message>
         <source>File Filters (*.flt);;All Files (*)</source>
-        <translatorcomment>LibreMerge&apos;s own text: not in WinMerge&apos;s catalog.</translatorcomment>
+        <translatorcomment>After WinMerge&apos;s &quot;File Filters (*.flt)|*.flt|All Files (*.*)|*.*||&quot;.</translatorcomment>
         <translation>Filtres de fitxer (*.flt);;Tots els fitxers (*)</translation>
     </message>
     <message>
@@ -1896,6 +1957,26 @@ Potser el fitxer és només de lectura?</translation>
         <translation>&amp;Anterior</translation>
     </message>
     <message>
+        <source>&amp;Mark All</source>
+        <translatorcomment>WinMerge&apos;s catalog leaves this text in English, and so does LibreMerge.</translatorcomment>
+        <translation>&amp;Mark All</translation>
+    </message>
+    <message>
+        <source>Mark All with Marker &amp;2</source>
+        <translatorcomment>WinMerge&apos;s catalog leaves this text in English, and so does LibreMerge.</translatorcomment>
+        <translation>Mark All with Marker &amp;2</translation>
+    </message>
+    <message>
+        <source>Mark All with Marker &amp;3</source>
+        <translatorcomment>WinMerge&apos;s catalog leaves this text in English, and so does LibreMerge.</translatorcomment>
+        <translation>Mark All with Marker &amp;3</translation>
+    </message>
+    <message>
+        <source>Clear &amp;Highlights</source>
+        <translatorcomment>WinMerge&apos;s catalog leaves this text in English, and so does LibreMerge.</translatorcomment>
+        <translation>Clear &amp;Highlights</translation>
+    </message>
+    <message>
         <source>Cancel</source>
         <translation>Cancel·la</translation>
     </message>
@@ -2075,11 +2156,6 @@ Potser el fitxer és només de lectura?</translation>
         <translation>Amb l&apos;editor &amp;extern</translation>
     </message>
     <message>
-        <source>Copy %1 to %2</source>
-        <translatorcomment>LibreMerge&apos;s own text: not in WinMerge&apos;s catalog.</translatorcomment>
-        <translation>Copia de %1 a %2</translation>
-    </message>
-    <message>
         <source>Delete %1</source>
         <translatorcomment>LibreMerge&apos;s own text: not in WinMerge&apos;s catalog.</translatorcomment>
         <translation>Suprimeix %1</translation>
@@ -2170,6 +2246,96 @@ Feu clic a Permet per a donar-lo, o trieu una carpeta que la contingui.</transla
     <message>
         <source>Error backing up file</source>
         <translation>Hi ha hagut un error en crear una còpia de seguretat del fitxer</translation>
+    </message>
+    <message>
+        <source>Left to Middle (%1)</source>
+        <translatorcomment>WinMerge&apos;s catalog has here the translation of &quot;Right to Middle (%1)&quot;, and there this one&apos;s: swapped back.</translatorcomment>
+        <translation>Esquerra cap al mig (%1)</translation>
+    </message>
+    <message>
+        <source>Left to Middle (%1 of %2)</source>
+        <translation>Esquerra al mig (%1 de %2)</translation>
+    </message>
+    <message>
+        <source>Left to Right (%1)</source>
+        <translation>Esquerra a dreta (%1)</translation>
+    </message>
+    <message>
+        <source>Left to Right (%1 of %2)</source>
+        <translation>Esquerra a dreta (%1 de %2)</translation>
+    </message>
+    <message>
+        <source>Left to... (%1)</source>
+        <translation>Esquerra a... (%1)</translation>
+    </message>
+    <message>
+        <source>Left to... (%1 of %2)</source>
+        <translation>Esquerra a... (%1 de %2)</translation>
+    </message>
+    <message>
+        <source>Middle to Left (%1)</source>
+        <translation>Mig cap a l&apos;esquerra (%1)</translation>
+    </message>
+    <message>
+        <source>Middle to Left (%1 of %2)</source>
+        <translation>Del mig a esquerra (%1 de %2)</translation>
+    </message>
+    <message>
+        <source>Middle to Right (%1)</source>
+        <translation>Mig cap a la dreta (%1)</translation>
+    </message>
+    <message>
+        <source>Middle to Right (%1 of %2)</source>
+        <translation>Del mig a dreta (%1 de %2)</translation>
+    </message>
+    <message>
+        <source>Middle to... (%1)</source>
+        <translation>Mig cap a... (%1)</translation>
+    </message>
+    <message>
+        <source>Middle to... (%1 of %2)</source>
+        <translation>Del mig a... (%1 de %2)</translation>
+    </message>
+    <message>
+        <source>Right to Middle (%1)</source>
+        <translatorcomment>WinMerge&apos;s catalog has here the translation of &quot;Left to Middle (%1)&quot;, and there this one&apos;s: swapped back.</translatorcomment>
+        <translation>Dreta cap al Mig (%1)</translation>
+    </message>
+    <message>
+        <source>Right to Middle (%1 of %2)</source>
+        <translation>Dreta al mig (%1 de %2)</translation>
+    </message>
+    <message>
+        <source>Right to Left (%1)</source>
+        <translation>Dreta a esquerra (%1)</translation>
+    </message>
+    <message>
+        <source>Right to Left (%1 of %2)</source>
+        <translation>Dreta a esquerra (%1 de %2)</translation>
+    </message>
+    <message>
+        <source>Right to... (%1)</source>
+        <translation>Dreta a... (%1)</translation>
+    </message>
+    <message>
+        <source>Right to... (%1 of %2)</source>
+        <translation>Dreta a... (%1 de %2)</translation>
+    </message>
+    <message>
+        <source>&amp;Copy</source>
+        <translation>&amp;Copia</translation>
+    </message>
+    <message>
+        <source>Left Side - Select Destination Folder:</source>
+        <translation>Costat esquerre - seleccioneu la carpeta de destinació:</translation>
+    </message>
+    <message>
+        <source>Middle Side - Select Destination Folder:</source>
+        <translation>Costat del mig - seleccioneu la carpeta de destinació:</translation>
+    </message>
+    <message>
+        <source>Right Side - Select Destination Folder:</source>
+        <translation>Costat dret - seleccioneu la carpeta de destinació:</translation>
     </message>
     <message numerus="yes">
         <source>Move %n item(s) to the Trash?</source>
@@ -2344,7 +2510,7 @@ Feu clic a Permet per a donar-lo, o trieu una carpeta que la contingui.</transla
     <name>HexBinaryModeDialog</name>
     <message>
         <source>Binary Mode</source>
-        <translatorcomment>After WinMerge&apos;s &quot;Mode binari...&quot;.</translatorcomment>
+        <translatorcomment>After WinMerge&apos;s &quot;&amp;Binary Mode...&quot;.</translatorcomment>
         <translation>Mode binari</translation>
     </message>
     <message>
@@ -2375,7 +2541,7 @@ Feu clic a Permet per a donar-lo, o trieu una carpeta que la contingui.</transla
     <name>HexCharacterSetDialog</name>
     <message>
         <source>Character Set</source>
-        <translatorcomment>After WinMerge&apos;s &quot;Taula de codificació de caràcters...&quot;.</translatorcomment>
+        <translatorcomment>After WinMerge&apos;s &quot;&amp;Character Set...&quot;.</translatorcomment>
         <translation>Taula de codificació de caràcters</translation>
     </message>
     <message>
@@ -2523,7 +2689,7 @@ Feu clic a Permet per a donar-lo, o trieu una carpeta que la contingui.</transla
     </message>
     <message>
         <source>&amp;Find what:</source>
-        <translatorcomment>LibreMerge&apos;s own text: not in WinMerge&apos;s catalog.</translatorcomment>
+        <translatorcomment>After WinMerge&apos;s &quot;Fi&amp;nd what:&quot;.</translatorcomment>
         <translation>Text a &amp;cercar:</translation>
     </message>
     <message>
@@ -2695,7 +2861,7 @@ Feu clic a Permet per a donar-lo, o trieu una carpeta que la contingui.</transla
     </message>
     <message>
         <source>Cut</source>
-        <translatorcomment>LibreMerge&apos;s own text: not in WinMerge&apos;s catalog.</translatorcomment>
+        <translatorcomment>After WinMerge&apos;s &quot;Cu&amp;t&quot;.</translatorcomment>
         <translation>Retalla</translation>
     </message>
     <message>
@@ -2789,7 +2955,7 @@ Feu clic a Permet per a donar-lo, o trieu una carpeta que la contingui.</transla
     </message>
     <message>
         <source>Find what:</source>
-        <translatorcomment>LibreMerge&apos;s own text: not in WinMerge&apos;s catalog.</translatorcomment>
+        <translatorcomment>After WinMerge&apos;s &quot;Fi&amp;nd what:&quot;.</translatorcomment>
         <translation>Text a cercar:</translation>
     </message>
     <message>
@@ -2809,7 +2975,7 @@ Feu clic a Permet per a donar-lo, o trieu una carpeta que la contingui.</transla
     </message>
     <message>
         <source>Replace with:</source>
-        <translatorcomment>LibreMerge&apos;s own text: not in WinMerge&apos;s catalog.</translatorcomment>
+        <translatorcomment>After WinMerge&apos;s &quot;Re&amp;place with:&quot;.</translatorcomment>
         <translation>Substitueix-ho per:</translation>
     </message>
     <message>
@@ -2871,17 +3037,17 @@ Feu clic a Permet per a donar-lo, o trieu una carpeta que la contingui.</transla
     </message>
     <message>
         <source>Cu&amp;t...</source>
-        <translatorcomment>LibreMerge&apos;s own text: not in WinMerge&apos;s catalog.</translatorcomment>
+        <translatorcomment>After WinMerge&apos;s &quot;Cu&amp;t&quot;.</translatorcomment>
         <translation>Re&amp;talla...</translation>
     </message>
     <message>
         <source>&amp;Copy...</source>
-        <translatorcomment>LibreMerge&apos;s own text: not in WinMerge&apos;s catalog.</translatorcomment>
+        <translatorcomment>After WinMerge&apos;s &quot;Copy&quot;.</translatorcomment>
         <translation>&amp;Copia...</translation>
     </message>
     <message>
         <source>&amp;Paste...</source>
-        <translatorcomment>LibreMerge&apos;s own text: not in WinMerge&apos;s catalog.</translatorcomment>
+        <translatorcomment>After WinMerge&apos;s &quot;&amp;Paste&quot;.</translatorcomment>
         <translation>&amp;Enganxa...</translation>
     </message>
     <message>
@@ -2890,12 +3056,11 @@ Feu clic a Permet per a donar-lo, o trieu una carpeta que la contingui.</transla
     </message>
     <message>
         <source>&amp;Find...</source>
-        <translatorcomment>LibreMerge&apos;s own text: not in WinMerge&apos;s catalog.</translatorcomment>
+        <translatorcomment>After WinMerge&apos;s &quot;Find&quot;.</translatorcomment>
         <translation>Ce&amp;rca...</translation>
     </message>
     <message>
         <source>Replace...</source>
-        <translatorcomment>LibreMerge&apos;s own text: not in WinMerge&apos;s catalog.</translatorcomment>
         <translation>Substitueix...</translation>
     </message>
     <message>
@@ -2973,7 +3138,6 @@ Feu clic a Permet per a donar-lo, o trieu una carpeta que la contingui.</transla
     </message>
     <message>
         <source>OVR</source>
-        <translatorcomment>LibreMerge&apos;s own text: not in WinMerge&apos;s catalog.</translatorcomment>
         <translation>OVR</translation>
     </message>
     <message>
@@ -2995,7 +3159,7 @@ Feu clic a Permet per a donar-lo, o trieu una carpeta que la contingui.</transla
     <name>HexViewSettingsDialog</name>
     <message>
         <source>View Settings</source>
-        <translatorcomment>After WinMerge&apos;s &quot;Opcions de visualització...&quot;.</translatorcomment>
+        <translatorcomment>After WinMerge&apos;s &quot;View &amp;Settings...&quot;.</translatorcomment>
         <translation>Opcions de visualització</translation>
     </message>
     <message>
@@ -3093,6 +3257,11 @@ Feu clic a Permet per a donar-lo, o trieu una carpeta que la contingui.</transla
         <source>Copy All to Left</source>
         <translatorcomment>After WinMerge&apos;s &quot;\nCopy All to Left&quot;.</translatorcomment>
         <translation>Copia-ho tot a l&apos;esquerra</translation>
+    </message>
+    <message>
+        <source>Auto Merge</source>
+        <translatorcomment>After WinMerge&apos;s &quot;\nAuto Merge (Ctrl+Alt+M)&quot;.</translatorcomment>
+        <translation>Fusiona automàticament</translation>
     </message>
     <message>
         <source>Undo</source>
@@ -3218,7 +3387,7 @@ Feu clic a Permet per a donar-lo, o trieu una carpeta que la contingui.</transla
     <message>
         <source>Flip Vertically</source>
         <translatorcomment>After WinMerge&apos;s &quot;Flip V&amp;ertically&quot;.</translatorcomment>
-        <translation>Volteja verticalment</translation>
+        <translation>Voltejar verticalment</translation>
     </message>
     <message>
         <source>Flip Horizontally</source>
@@ -3276,7 +3445,7 @@ Feu clic a Permet per a donar-lo, o trieu una carpeta que la contingui.</transla
 %1
 
 %2</source>
-        <translatorcomment>After WinMerge&apos;s &quot;No es pot obrir el fitxer\n%1\n\n%2&quot;.</translatorcomment>
+        <translatorcomment>After WinMerge&apos;s &quot;Cannot open file\n%1\n\n%2&quot;.</translatorcomment>
         <translation>No es poden obrir els fitxers
 %1
 
@@ -3284,7 +3453,7 @@ Feu clic a Permet per a donar-lo, o trieu una carpeta que la contingui.</transla
     </message>
     <message>
         <source>Pt: (%1, %2)  RGBA: (%3, %4, %5, %6)  </source>
-        <translatorcomment>LibreMerge&apos;s own text: not in WinMerge&apos;s catalog.</translatorcomment>
+        <translatorcomment>After WinMerge&apos;s &quot;Pt: (%d, %d)  RGBA: (%d, %d, %d, %d)  &quot;.</translatorcomment>
         <translation>Pt: (%1, %2)  RGBA: (%3, %4, %5, %6)  </translation>
     </message>
     <message>
@@ -3299,7 +3468,6 @@ Feu clic a Permet per a donar-lo, o trieu una carpeta que la contingui.</transla
     </message>
     <message>
         <source>Rc: (%1, %2)  </source>
-        <translatorcomment>LibreMerge&apos;s own text: not in WinMerge&apos;s catalog.</translatorcomment>
         <translation>Rc: (%1, %2)  </translation>
     </message>
     <message>
@@ -3309,12 +3477,10 @@ Feu clic a Permet per a donar-lo, o trieu una carpeta que la contingui.</transla
     </message>
     <message>
         <source>Flipped: %1  </source>
-        <translatorcomment>LibreMerge&apos;s own text: not in WinMerge&apos;s catalog.</translatorcomment>
         <translation>Voltejat: %1  </translation>
     </message>
     <message>
         <source>Rotated: %1  </source>
-        <translatorcomment>LibreMerge&apos;s own text: not in WinMerge&apos;s catalog.</translatorcomment>
         <translation>Girat: %1  </translation>
     </message>
     <message>
@@ -4166,6 +4332,11 @@ Feu clic a Permet per a donar-lo, o trieu una carpeta que la contingui.</transla
         <translation>Copia-ho tot a l&apos;es&amp;querra</translation>
     </message>
     <message>
+        <source>A&amp;uto Merge</source>
+        <translatorcomment>After WinMerge&apos;s &quot;A&amp;uto Merge\tCtrl+Alt+M&quot;.</translatorcomment>
+        <translation>Combina a&amp;utomàticament</translation>
+    </message>
+    <message>
         <source>S&amp;wap Panes</source>
         <translatorcomment>After WinMerge&apos;s &quot;Sw&amp;ap Panes&quot;.</translatorcomment>
         <translation>&amp;Intercanvia les subfinestres</translation>
@@ -4319,7 +4490,7 @@ Feu clic a Permet per a donar-lo, o trieu una carpeta que la contingui.</transla
     </message>
     <message>
         <source>&amp;About LibreMerge</source>
-        <translatorcomment>LibreMerge&apos;s own text: not in WinMerge&apos;s catalog.</translatorcomment>
+        <translatorcomment>After WinMerge&apos;s &quot;About WinMerge&quot;.</translatorcomment>
         <translation>&amp;Quant al LibreMerge</translation>
     </message>
     <message>
@@ -4622,8 +4793,7 @@ S&apos;està comprovant la identitat binària...</translation>
     <name>NewComparisonView</name>
     <message>
         <source>Compare</source>
-        <translatorcomment>After WinMerge&apos;s &quot;Compare&quot;.</translatorcomment>
-        <translation>Compara</translation>
+        <translation>Comparació</translation>
     </message>
     <message>
         <source>Cancel</source>
@@ -4767,7 +4937,7 @@ S&apos;està comprovant la identitat binària...</translation>
     </message>
     <message>
         <source>Ignore C&amp;omment Differences</source>
-        <translatorcomment>After WinMerge&apos;s &quot;Ignore C&amp;omment Differences&quot;.</translatorcomment>
+        <translatorcomment>After WinMerge&apos;s &quot;Ignore C&amp;omment Differences&quot;, whose translation reads &quot;Ingora&quot;.</translatorcomment>
         <translation>Ignora les diferències en els c&amp;omentaris</translation>
     </message>
     <message>
@@ -4935,7 +5105,7 @@ S&apos;està comprovant la identitat binària...</translation>
     </message>
     <message>
         <source>Ignore comment differences</source>
-        <translatorcomment>After WinMerge&apos;s &quot;Ignore c&amp;omment differences&quot;.</translatorcomment>
+        <translatorcomment>After WinMerge&apos;s &quot;Ignore c&amp;omment differences&quot;, whose translation reads &quot;Ingora&quot;.</translatorcomment>
         <translation>Ignora les diferències en els comentaris</translation>
     </message>
     <message>
@@ -4997,18 +5167,23 @@ S&apos;està comprovant la identitat binària...</translation>
         <translation>cap</translation>
     </message>
     <message>
+        <source>&amp;Hatch deleted lines</source>
+        <translatorcomment>WinMerge&apos;s catalog leaves this text in English, and so does LibreMerge.</translatorcomment>
+        <translation>&amp;Hatch deleted lines</translation>
+    </message>
+    <message>
         <source>View &amp;Settings...</source>
-        <translatorcomment>After WinMerge&apos;s &quot;Opcions de visualització...&quot;.</translatorcomment>
+        <translatorcomment>After WinMerge&apos;s &quot;View &amp;Settings...&quot;.</translatorcomment>
         <translation>Opcions de &amp;visualització...</translation>
     </message>
     <message>
         <source>&amp;Binary Mode...</source>
-        <translatorcomment>After WinMerge&apos;s &quot;Mode binari...&quot;.</translatorcomment>
+        <translatorcomment>After WinMerge&apos;s &quot;&amp;Binary Mode...&quot;.</translatorcomment>
         <translation>Mode &amp;binari...</translation>
     </message>
     <message>
         <source>&amp;Character Set...</source>
-        <translatorcomment>After WinMerge&apos;s &quot;Taula de codificació de caràcters...&quot;.</translatorcomment>
+        <translatorcomment>After WinMerge&apos;s &quot;&amp;Character Set...&quot;.</translatorcomment>
         <translation>Taula de &amp;codificació de caràcters...</translation>
     </message>
     <message>
@@ -5326,7 +5501,7 @@ Useu valors entre 1 i %1.</translation>
     </message>
     <message>
         <source>Options files (*.ini);;All Files (*)</source>
-        <translatorcomment>After WinMerge&apos;s &quot;Fitxers d&apos;opcions de configuració (*.ini)|*.ini|Tots els fitxers (*.*)|*.*||&quot;.</translatorcomment>
+        <translatorcomment>After WinMerge&apos;s &quot;Options files (*.ini)|*.ini|All Files (*.*)|*.*||&quot;.</translatorcomment>
         <translation>Fitxers d&apos;opcions de configuració (*.ini);;Tots els fitxers (*)</translation>
     </message>
     <message>
@@ -5462,10 +5637,6 @@ Useu valors entre 1 i %1.</translation>
         <translation>Marge:</translation>
     </message>
     <message>
-        <source>Search Marker:</source>
-        <translation>Marcador de cerca:</translation>
-    </message>
-    <message>
         <source>User Defined Marker 1:</source>
         <translation>Marcador definit per l&apos;usuari1:</translation>
     </message>
@@ -5541,7 +5712,7 @@ Useu valors entre 1 i %1.</translation>
     </message>
     <message>
         <source>CSV</source>
-        <translatorcomment>LibreMerge&apos;s own text: not in WinMerge&apos;s catalog.</translatorcomment>
+        <translatorcomment>After WinMerge&apos;s &quot;&amp;CSV&quot;.</translatorcomment>
         <translation>CSV</translation>
     </message>
     <message>
@@ -5554,7 +5725,7 @@ Useu valors entre 1 i %1.</translation>
     </message>
     <message>
         <source>TSV</source>
-        <translatorcomment>LibreMerge&apos;s own text: not in WinMerge&apos;s catalog.</translatorcomment>
+        <translatorcomment>After WinMerge&apos;s &quot;&amp;TSV&quot;.</translatorcomment>
         <translation>TSV</translation>
     </message>
     <message>
@@ -5571,7 +5742,7 @@ Useu valors entre 1 i %1.</translation>
     </message>
     <message>
         <source>Binary file &amp;patterns:</source>
-        <translatorcomment>After WinMerge&apos;s &quot;Patrons de fitxer binari:&quot;.</translatorcomment>
+        <translatorcomment>After WinMerge&apos;s &quot;Binary file &amp;patterns:&quot;.</translatorcomment>
         <translation>&amp;Patrons de fitxer binari:</translation>
     </message>
     <message>
@@ -5721,6 +5892,21 @@ Useu valors entre 1 i %1.</translation>
         <translation>Caràcters de separació de paraules:</translation>
     </message>
     <message>
+        <source>&amp;SQL dialect:</source>
+        <translatorcomment>WinMerge&apos;s catalog leaves this text in English, and so does LibreMerge.</translatorcomment>
+        <translation>&amp;SQL dialect:</translation>
+    </message>
+    <message>
+        <source>Find Highlight:</source>
+        <translatorcomment>WinMerge&apos;s catalog leaves this text in English, and so does LibreMerge.</translatorcomment>
+        <translation>Find Highlight:</translation>
+    </message>
+    <message>
+        <source>Double Click Highlight:</source>
+        <translatorcomment>WinMerge&apos;s catalog leaves this text in English, and so does LibreMerge.</translatorcomment>
+        <translation>Double Click Highlight:</translation>
+    </message>
+    <message>
         <source>Items saved to or restored from the project file:</source>
         <translation>Elements desats a o restaurats del fitxer de projecte:</translation>
     </message>
@@ -5764,9 +5950,7 @@ Useu valors entre 1 i %1.</translation>
         <source>Parameters:
 $file: Current file path
 $linenum: Current cursor line number</source>
-        <translatorcomment>After WinMerge&apos;s &quot;Parameters:
-$file: Current file path
-$linenum: Current cursor line number&quot;.</translatorcomment>
+        <translatorcomment>After WinMerge&apos;s &quot;Parameters:\n$file: Current file path\n$linenum: Current cursor line number&quot;, whose translation has a stray &quot;\n&quot;.</translatorcomment>
         <translation>Podeu indicar els següents paràmetres al camí:
 $file: Camí del fitxer actual
 $linenum: Línia de la posició actual del cursor</translation>
@@ -5921,10 +6105,12 @@ Restart required.&quot;.</translatorcomment>
     </message>
     <message>
         <source>Enable archive file support</source>
+        <translatorcomment>After WinMerge&apos;s &quot;&amp;Enable archive file support&quot;.</translatorcomment>
         <translation>Habilita el suport de fitxers d&apos;arxivament</translation>
     </message>
     <message>
         <source>Detect archive type from file signature</source>
+        <translatorcomment>After WinMerge&apos;s &quot;&amp;Detect archive type from file signature&quot;.</translatorcomment>
         <translation>Detecta el tipus d&apos;arxiu a partir de la signatura del fitxer</translation>
     </message>
     <message>
@@ -5939,13 +6125,13 @@ Restart required.&quot;.</translatorcomment>
     </message>
     <message>
         <source>&amp;Add...</source>
-        <translatorcomment>LibreMerge&apos;s own text: not in WinMerge&apos;s catalog.</translatorcomment>
+        <translatorcomment>After WinMerge&apos;s &quot;Add&quot;.</translatorcomment>
         <translation>&amp;Afegeix...</translation>
     </message>
     <message>
         <source>Re&amp;move</source>
-        <translatorcomment>LibreMerge&apos;s own text: not in WinMerge&apos;s catalog.</translatorcomment>
-        <translation>&amp;Elimina</translation>
+        <translatorcomment>After WinMerge&apos;s &quot;Remove&quot;.</translatorcomment>
+        <translation>&amp;Suprimeix</translation>
     </message>
 </context>
 <context>
@@ -6011,12 +6197,12 @@ Restart required.&quot;.</translatorcomment>
     </message>
     <message>
         <source>Bro&amp;wse...</source>
-        <translatorcomment>After WinMerge&apos;s &quot;N&amp;avega...&quot;.</translatorcomment>
+        <translatorcomment>After WinMerge&apos;s &quot;Bro&amp;wse...&quot;.</translatorcomment>
         <translation>Na&amp;vega...</translation>
     </message>
     <message>
         <source>&amp;Format</source>
-        <translatorcomment>After WinMerge&apos;s &quot;Format&quot;.</translatorcomment>
+        <translatorcomment>After WinMerge&apos;s &quot;&amp;Format&quot;.</translatorcomment>
         <translation>&amp;Format</translation>
     </message>
     <message>
@@ -6037,7 +6223,7 @@ Restart required.&quot;.</translatorcomment>
     </message>
     <message>
         <source>&amp;Context:</source>
-        <translatorcomment>After WinMerge&apos;s &quot;Context:&quot;.</translatorcomment>
+        <translatorcomment>After WinMerge&apos;s &quot;&amp;Context:&quot;.</translatorcomment>
         <translation>C&amp;ontext:</translation>
     </message>
     <message>
@@ -6070,7 +6256,7 @@ Restart required.&quot;.</translatorcomment>
     </message>
     <message>
         <source>All Files (*)</source>
-        <translatorcomment>After WinMerge&apos;s &quot;Tots els fitxers (*.*)|*.*||&quot;.</translatorcomment>
+        <translatorcomment>After WinMerge&apos;s &quot;All Files (*.*)|*.*||&quot;.</translatorcomment>
         <translation>Tots els fitxers (*)</translation>
     </message>
     <message>
@@ -6112,7 +6298,7 @@ Feu clic a Permet per a donar-lo, o trieu una carpeta que la contingui.</transla
     </message>
     <message>
         <source>Could not write to file %1.</source>
-        <translatorcomment>After WinMerge&apos;s &quot;No s&apos;ha pogut escriure al fitxer  %1.&quot;.</translatorcomment>
+        <translatorcomment>After WinMerge&apos;s &quot;Could not write to file %1.&quot;.</translatorcomment>
         <translation>No s&apos;ha pogut escriure al fitxer %1.</translation>
     </message>
 </context>
@@ -6290,7 +6476,7 @@ de2	a2
     </message>
     <message>
         <source>Tab-Separated Values (*.tsv *.txt);;All Files (*)</source>
-        <translatorcomment>LibreMerge&apos;s own text: not in WinMerge&apos;s catalog.</translatorcomment>
+        <translatorcomment>WinMerge&apos;s catalog leaves this text in English: translated for LibreMerge.</translatorcomment>
         <translation>Valors separats per tabulacions (*.tsv *.txt);;Tots els fitxers (*)</translation>
     </message>
     <message>
@@ -6359,7 +6545,7 @@ Feu clic a Permet perquè pugui obrir la carpeta que es mostra, o trieu una carp
     </message>
     <message>
         <source>Compare &amp;As</source>
-        <translatorcomment>WinMerge&apos;s catalog leaves this text in English: translated for LibreMerge.</translatorcomment>
+        <translatorcomment>After WinMerge&apos;s &quot;Co&amp;mpare As&quot;.</translatorcomment>
         <translation>Compara &amp;com</translation>
     </message>
     <message>
@@ -6468,6 +6654,11 @@ Feu clic a Permet perquè pugui obrir la carpeta que es mostra, o trieu una carp
         <translation>Copia-ho tot a l&apos;esquerra</translation>
     </message>
     <message>
+        <source>Auto Merge</source>
+        <translatorcomment>After WinMerge&apos;s &quot;\nAuto Merge (Ctrl+Alt+M)&quot;.</translatorcomment>
+        <translation>Fusiona automàticament</translation>
+    </message>
+    <message>
         <source>Undo</source>
         <translatorcomment>After WinMerge&apos;s &quot;&amp;Undo&quot;.</translatorcomment>
         <translation>Desfés</translation>
@@ -6560,6 +6751,11 @@ Feu clic a Permet perquè pugui obrir la carpeta que es mostra, o trieu una carp
         <translation>&amp;Reinicialitza-ho tot</translation>
     </message>
     <message>
+        <source>E&amp;xclude This Column from Alignment</source>
+        <translatorcomment>WinMerge&apos;s catalog leaves this text in English, and so does LibreMerge.</translatorcomment>
+        <translation>E&amp;xclude This Column from Alignment</translation>
+    </message>
+    <message>
         <source>&amp;Filter by This Column</source>
         <translatorcomment>WinMerge&apos;s catalog leaves this text in English: translated for LibreMerge.</translatorcomment>
         <translation>&amp;Filtra per aquesta columna</translation>
@@ -6605,6 +6801,11 @@ Feu clic a Permet perquè pugui obrir la carpeta que es mostra, o trieu una carp
             <numerusform>S&apos;ha trobat %n diferència</numerusform>
             <numerusform>S&apos;han trobat %n diferències</numerusform>
         </translation>
+    </message>
+    <message>
+        <source>, Word Diff. %1 of %2</source>
+        <translatorcomment>WinMerge&apos;s catalog leaves this text in English, and so does LibreMerge.</translatorcomment>
+        <translation>, Word Diff. %1 of %2</translation>
     </message>
     <message>
         <source>  •  delimiter: %1</source>

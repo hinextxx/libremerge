@@ -18,6 +18,7 @@ qt_add_executable(LibreMerge
   Translations.cpp
   MainWindow.cpp
   MessageBoxes.cpp
+  AutoMerge.cpp
   NewComparisonView.cpp
   FileCompareView.cpp
   TableCompareView.cpp
@@ -85,7 +86,7 @@ qt_add_resources(LibreMerge "i18n"
   PREFIX "/i18n"
   BASE i18n
   FILES i18n/libremerge_ca.qm i18n/libremerge_de.qm i18n/libremerge_es.qm
-    i18n/libremerge_fr.qm i18n/libremerge_pt_BR.qm
+    i18n/libremerge_fr.qm i18n/libremerge_pt_BR.qm i18n/libremerge_zh_CN.qm
 )
 
 # About box: the contributors list (shown by the Contributors button) and
@@ -237,8 +238,8 @@ endif()
 set_target_properties(LibreMerge PROPERTIES
   MACOSX_BUNDLE TRUE
   MACOSX_BUNDLE_GUI_IDENTIFIER org.libremerge.LibreMerge
-  MACOSX_BUNDLE_BUNDLE_VERSION 1.8.0
-  MACOSX_BUNDLE_SHORT_VERSION_STRING 1.8.0
+  MACOSX_BUNDLE_BUNDLE_VERSION 1.9.0
+  MACOSX_BUNDLE_SHORT_VERSION_STRING 1.9.0
   MACOSX_BUNDLE_ICON_FILE AppIcon.icns
   MACOSX_BUNDLE_BUNDLE_NAME LibreMerge
   MACOSX_BUNDLE_INFO_PLIST ${CMAKE_SOURCE_DIR}/packaging/Info.plist.in

@@ -113,6 +113,7 @@ run_one selftest-folder3
 run_one selftest-service
 run_one selftest-marker
 run_one selftest-folder-sync
+run_one selftest-folder-copy-to
 run_one selftest-folder3-ops
 run_one selftest-folder-content
 run_one selftest-compare-methods
@@ -123,7 +124,9 @@ LIBREMERGE_LANGUAGE=de run_one selftest-app-menu
 LIBREMERGE_LANGUAGE=es run_one selftest-app-menu
 LIBREMERGE_LANGUAGE=ca run_one selftest-app-menu
 LIBREMERGE_LANGUAGE=fr run_one selftest-app-menu
+LIBREMERGE_LANGUAGE=zh_CN run_one selftest-app-menu
 run_one selftest-about
+run_one selftest-window-icon
 run_one selftest-options
 run_one selftest-general-options
 run_one selftest-tab-close
@@ -156,13 +159,14 @@ LIBREMERGE_LANGUAGE=de run_one selftest-qt-i18n
 LIBREMERGE_LANGUAGE=es run_one selftest-qt-i18n
 LIBREMERGE_LANGUAGE=ca run_one selftest-qt-i18n
 LIBREMERGE_LANGUAGE=fr run_one selftest-qt-i18n
+LIBREMERGE_LANGUAGE=zh_CN run_one selftest-qt-i18n
 # the accelerator letters of the menus, one item each, in every catalog
 # (English keeps WinMerge's letters as they stand)
-for lang in pt_BR de es ca fr; do
+for lang in pt_BR de es ca fr zh_CN; do
   LIBREMERGE_LANGUAGE=$lang run_one selftest-menu-mnemonics
 done
 # (the request for a star and the Help menu's pages, in every language)
-for lang in en pt_BR de es ca fr; do
+for lang in en pt_BR de es ca fr zh_CN; do
   LIBREMERGE_LANGUAGE=$lang run_one selftest-star-prompt
 done
 run_one selftest-desktop-integration
@@ -170,6 +174,8 @@ run_one selftest-table "$TMP/left.csv" "$TMP/right.csv"
 run_one selftest-image "$TMP/left.png" "$TMP/right.png"
 run_one selftest-image "$TMP/big.png" "$TMP/small.png"
 run_one selftest-merge3 "$TMP/w3a.txt" "$TMP/w3b.txt" "$TMP/w3c.txt"
+run_one selftest-auto-merge
+run_one selftest-ghost-hatch
 
 echo "== $fails failure(s)"
 exit "$((fails > 0 ? 1 : 0))"
